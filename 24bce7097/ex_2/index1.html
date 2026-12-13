@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Registration Form</title>
+  <!-- Font Awesome 4.7.0 CDN (matches https://fontawesome.com/v4/icons/) -->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="form-wrapper">
+    <div class="form-container">
+      <h2>Responsive Registration<br>Form</h2>
+
+      <form action="#">
+        <!-- Email -->
+        <div class="input-field">
+          <span><i aria-hidden="true" class="fa fa-envelope"></i></span>
+          <input type="email" name="email" placeholder="Email" required />
+        </div>
+
+        <!-- Password -->
+        <div class="input-field">
+          <span><i aria-hidden="true" class="fa fa-lock"></i></span>
+          <input type="password" name="password" placeholder="Password" required />
+        </div>
+
+        <!-- Re-type Password -->
+        <div class="input-field">
+          <span><i aria-hidden="true" class="fa fa-lock"></i></span>
+          <input type="password" name="retype_password" placeholder="Re-type Password" required />
+        </div>
+
+        <!-- First Name & Last Name Row -->
+        <div class="row">
+          <div class="col-half">
+            <div class="input-field">
+              <span><i aria-hidden="true" class="fa fa-user"></i></span>
+              <input type="text" name="first_name" placeholder="First Name" required />
+            </div>
+          </div>
+          <div class="col-half">
+            <div class="input-field">
+              <span><i aria-hidden="true" class="fa fa-user"></i></span>
+              <input type="text" name="last_name" placeholder="Last Name" required />
+            </div>
+          </div>
+        </div>
+
+        <!-- Gender Selection -->
+        <div class="input-field radio-option">
+          <input type="radio" name="gender" id="male" value="male">
+          <label for="male">Male</label>
+
+          <input type="radio" name="gender" id="female" value="female">
+          <label for="female">Female</label>
+        </div>
+
+        <!-- Country Dropdown -->
+        <div class="input-field select-option">
+          <select name="country" required>
+            <option value="" disabled selected>Select a country</option>
+            <option value="in">India</option>
+            <option value="us">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="ca">Canada</option>
+            <option value="au">Australia</option>
+          </select>
+          <div class="select-arrow"><i class="fa fa-caret-down"></i></div>
+        </div>
+
+        <!-- Checkboxes -->
+        <div class="input-field checkbox-option">
+          <input type="checkbox" id="terms" required>
+          <label for="terms">I agree with terms and conditions</label>
+        </div>
+
+        <div class="input-field checkbox-option">
+          <input type="checkbox" id="newsletter">
+          <label for="newsletter">I want to receive the newsletter</label>
+        </div>
+
+        <!-- Submit Button -->
+        <input class="button" type="submit" value="Register" />
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
